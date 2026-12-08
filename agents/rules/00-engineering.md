@@ -86,8 +86,8 @@ When asked to review a PR, draft the comment in this shape. Show it; never post 
   change. Then specifics (symbols, files, per-platform sub-bullets, or a short code
   example when it removes ambiguity). Then `Why:` in one or two sentences. Questions
   for the author go inline as a direct question.
-- Name symbols and files, not line numbers. Plain text: no headers beyond the group
-  names, no tables, no bold.
+- Name symbols and files, not line numbers. Markdown: backticks for symbols, files
+  and values; bold group names and `**Why:**`; no tables or extra headers.
 - Only requests the author can act on in this PR. Program or Linear gaps go to the
   user separately, not in the comment.
 - Validate every item against the current PR head before drafting; re-check if the
