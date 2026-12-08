@@ -75,6 +75,24 @@ internal code and framework guarantees.
   decisions and report blockers in their output; the main session mediates all user
   interaction and pre-authorizes predictable decisions before delegating.
 
+### PR review drafts
+When asked to review a PR, draft the comment in this shape. Show it; never post it.
+- Line 1: `Review: #<n>`. Line 2: what's good, if anything, with a short reason
+  (`👍 on X. It's …`).
+- Numbered items, numbering continuous across groups, under gates in this order:
+  `Before merge`, `Before the flag goes on` (or whichever rollout gate applies),
+  `Nit`. Omit empty groups.
+- Each item: line 1 is the request as one imperative sentence naming exactly what to
+  change. Then specifics (symbols, files, per-platform sub-bullets, or a short code
+  example when it removes ambiguity). Then `Why:` in one or two sentences. Questions
+  for the author go inline as a direct question.
+- Name symbols and files, not line numbers. Plain text: no headers beyond the group
+  names, no tables, no bold.
+- Only requests the author can act on in this PR. Program or Linear gaps go to the
+  user separately, not in the comment.
+- Validate every item against the current PR head before drafting; re-check if the
+  head moves.
+
 ## Git
 
 - Never add a `Co-Authored-By` trailer for the assistant to commit messages, in any
