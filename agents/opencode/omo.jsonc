@@ -31,14 +31,16 @@
       "sisyphus": {"model": "anthropic/claude-opus-5-5", "reasoning": "medium"},
       // Planner, low volume. Keep Fable here.
       "prometheus": {"model": "anthropic/claude-fable-5-1", "reasoning": "max"},
-      // Implementation worker. gpt-6.1-sol is gpt-5.6's successor in the same `sol`
-      // family at half the price.
-      "hephaestus": {"model": "openai/gpt-6.1-sol", "reasoning": "high"},
+      // No OpenAI key on this machine (2026-11-05), so every former openai/* slot runs
+      // Opus 5.5 at its old reasoning level. Previous: hephaestus/metis/momus and
+      // unspecified-* on openai/gpt-6.1-sol; oracle/ultrabrain/deep on openai/gpt-6-astra.
+      // Implementation worker.
+      "hephaestus": {"model": "anthropic/claude-opus-5-5", "reasoning": "high"},
       // Architecture/debugging consult.
-      "oracle": {"model": "openai/gpt-6-astra", "reasoning": "max"},
+      "oracle": {"model": "anthropic/claude-opus-5-5", "reasoning": "max"},
       // Strategy and critical review.
-      "metis": {"model": "openai/gpt-6.1-sol", "reasoning": "high"},
-      "momus": {"model": "openai/gpt-6.1-sol", "reasoning": "high"},
+      "metis": {"model": "anthropic/claude-opus-5-5", "reasoning": "high"},
+      "momus": {"model": "anthropic/claude-opus-5-5", "reasoning": "high"},
       // Docs/code search and context management.
       "librarian": {"model": "anthropic/claude-sonnet-5-5"},
       "atlas": {"model": "anthropic/claude-sonnet-5-5"},
@@ -49,12 +51,12 @@
     "categories": {
       "visual-engineering": {"model": "anthropic/claude-sonnet-5-5", "reasoning": "high"},
       "artistry": {"model": "anthropic/claude-sonnet-5-5", "reasoning": "high"},
-      "ultrabrain": {"model": "openai/gpt-6-astra", "reasoning": "max"},
-      "deep": {"model": "openai/gpt-6-astra", "reasoning": "max"},
+      "ultrabrain": {"model": "anthropic/claude-opus-5-5", "reasoning": "max"},
+      "deep": {"model": "anthropic/claude-opus-5-5", "reasoning": "max"},
       "quick": {"model": "anthropic/claude-haiku-4-5"},
       "writing": {"model": "anthropic/claude-sonnet-5-5"},
-      "unspecified-low": {"model": "openai/gpt-6.1-sol", "reasoning": "low"},
-      "unspecified-high": {"model": "openai/gpt-6.1-sol", "reasoning": "high"}
+      "unspecified-low": {"model": "anthropic/claude-opus-5-5", "reasoning": "low"},
+      "unspecified-high": {"model": "anthropic/claude-opus-5-5", "reasoning": "high"}
     }
   }
 }
