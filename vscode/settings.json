@@ -18,4 +18,5 @@
   "workbench.colorTheme": "Neon Sign Muted",
   "git.blame.editorDecoration.enabled": true,
   "git.blame.statusBarItem.enabled": true,
+  "task.allowAutomaticTasks": "on",
 }
