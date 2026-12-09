@@ -71,6 +71,10 @@ internal code and framework guarantees.
 - **Research goes straight to the URL.** When the canonical page is guessable (npm
   package, GitHub repo, product docs), fetch it directly. No broad search chains for
   something the user could name in seconds; ask for the URL instead.
+- **Read the docs before giving the user steps.** Any answer about where a setting
+  lives, which button to press, or how a third-party tool or UI behaves comes from its
+  official docs, fetched in this turn, with the link. Never send the user to test a
+  guess. If you can't find it in the docs, say so instead of guessing.
 - **Autonomous background workers don't wait for input.** They make reasonable default
   decisions and report blockers in their output; the main session mediates all user
   interaction and pre-authorizes predictable decisions before delegating.
